@@ -37,7 +37,7 @@
   "author": "Tim Green <rawveg@gmail.com>",
   "license": "AGPL-3.0",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "json2md": "^2.0.3",
     "markdown-table": "^3.0.4",
     "ollama": "^0.5.11",
